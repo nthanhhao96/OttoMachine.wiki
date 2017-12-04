@@ -7,7 +7,7 @@
 2. After selecting an Account, users will be ask to choose an action
 (If the user doens’t wish to continue, she/he can simply press logout or close the application)
 
-![](https://github.com/nthanhhao96/PhotoForOtto/blob/master/Screen%20Shot%202017-12-04%20at%2022.42.24.png)
+![](https://github.com/nthanhhao96/PhotoForOtto/blob/master/Screen%20Shot%202017-12-04%20at%2023.28.14.png)
 
 ## Deposit 
 
